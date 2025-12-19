@@ -1,0 +1,5 @@
+{
+  "name": "Veo Animator",
+  "description": "Upload an image, generate a descriptive prompt, and animate it into a video using Google Veo AI.",
+  "requestFramePermissions": []
+}
